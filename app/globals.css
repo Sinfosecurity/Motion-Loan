@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Enhanced MotionYield brand colors with sophisticated red palette */
+  --brand-red: #d63a2f;
+  --brand-red-600: #b91c1c;
+  --brand-red-50: #fef2f2;
+  --brand-accent: #ff6b6b;
+  --brand-muted: #f1c4c4;
+
+  /* Updated base colors for premium fintech aesthetic */
+  --background: #ffffff;
+  --foreground: #4a4a4a;
+  --card: #f8f9fa;
+  --card-foreground: #4a4a4a;
+  --popover: #ffffff;
+  --popover-foreground: #4a4a4a;
+  --primary: #d63a2f;
+  --primary-foreground: #ffffff;
+  --secondary: #ff6b6b;
+  --secondary-foreground: #ffffff;
+  --muted: #f1c4c4;
+  --muted-foreground: #4a4a4a;
+  --accent: #ff6b6b;
+  --accent-foreground: #ffffff;
+  --destructive: #d63a2f;
+  --destructive-foreground: #ffffff;
+  --border: #e0e0e0;
+  --input: #ffffff;
+  --ring: rgba(214, 58, 47, 0.5);
+  --chart-1: #d63a2f;
+  --chart-2: #ff6b6b;
+  --chart-3: #f1c4c4;
+  --chart-4: #4a4a4a;
+  --chart-5: #ffffff;
+  --radius: 0.625rem;
+  --sidebar: #f8f9fa;
+  --sidebar-foreground: #4a4a4a;
+  --sidebar-primary: #d63a2f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ff6b6b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #e0e0e0;
+  --sidebar-ring: rgba(214, 58, 47, 0.5);
+}
+
+.dark {
+  /* Enhanced dark mode with sophisticated red accents */
+  --background: #1a1a1a;
+  --foreground: #ffffff;
+  --card: #2a2a2a;
+  --card-foreground: #ffffff;
+  --popover: #2a2a2a;
+  --popover-foreground: #ffffff;
+  --primary: #ff6b6b;
+  --primary-foreground: #ffffff;
+  --secondary: #d63a2f;
+  --secondary-foreground: #ffffff;
+  --muted: #3a3a3a;
+  --muted-foreground: #a0a0a0;
+  --accent: #ff6b6b;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4444;
+  --destructive-foreground: #ffffff;
+  --border: #3a3a3a;
+  --input: #2a2a2a;
+  --ring: rgba(255, 107, 107, 0.5);
+  --chart-1: #ff6b6b;
+  --chart-2: #d63a2f;
+  --chart-3: #f1c4c4;
+  --chart-4: #ffffff;
+  --chart-5: #a0a0a0;
+  --sidebar: #2a2a2a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff6b6b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #d63a2f;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #3a3a3a;
+  --sidebar-ring: rgba(255, 107, 107, 0.5);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Added premium fintech animations and effects */
+@layer utilities {
+  .gradient-red {
+    background: linear-gradient(135deg, #d63a2f 0%, #ff6b6b 100%);
+  }
+
+  .gradient-red-subtle {
+    background: linear-gradient(135deg, #f1c4c4 0%, #fef2f2 100%);
+  }
+
+  .shadow-red {
+    box-shadow: 0 4px 14px 0 rgba(214, 58, 47, 0.15);
+  }
+
+  .shadow-red-lg {
+    box-shadow: 0 10px 25px -3px rgba(214, 58, 47, 0.2), 0 4px 6px -2px rgba(214, 58, 47, 0.1);
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+
+  .hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(214, 58, 47, 0.15);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
